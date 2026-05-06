@@ -1,6 +1,6 @@
 # E-Learning-platform-
 
-**NAME** : LK Roghtih
+**NAME** : LK Roghtih, Sailesh M
 
 **descripction** :
 
