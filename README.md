@@ -1,6 +1,6 @@
 # E-Learning-platform-
 
-**NAME** : LK Roghtih
+**NAME** : Sailesh M and Roghith L K
 
 **descripction** :
 
